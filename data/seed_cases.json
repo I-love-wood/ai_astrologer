@@ -1,0 +1,866 @@
+[
+  {
+    "case_id": "case_001",
+    "nickname": "天奇(示例)",
+    "gender": "乾造",
+    "birth_time_raw": "1990-05-18 12:00",
+    "birth_place": "四川省成都市",
+    "longitude": 104.06,
+    "birth_time_solar": "1990-05-18 11:00:24",
+    "bazi": {
+      "year": "庚午",
+      "month": "辛巳",
+      "day": "己丑",
+      "day_master": "己土",
+      "hour": "庚午"
+    },
+    "life_events": [
+      {
+        "year": 2018,
+        "event": "辞职创业，开设个人工作室，初期面临财务压力。"
+      },
+      {
+        "year": 2021,
+        "event": "事业好转，知名度提升，获得核心合伙人支持。"
+      },
+      {
+        "year": 2023,
+        "event": "有大额固定资产支出（购房/购车），精神压力较大。"
+      }
+    ],
+    "ai_report_mock": "日元己土生于巳月，火旺土相，日元身强。喜金水，忌火土。性格沉稳、守信用，但火土重容易固执内耗。2018戊戌年劫财旺，财源受阻，故创业初期压力大。2021辛丑年食神生财，事业转机。2023癸卯年偏财透出，卯木生巳火，压力较大但有财流出。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 5,
+      "rating_wealth": 4,
+      "rating_love": 4,
+      "rating_health": 5,
+      "user_comment": "性格和经历非常准。2018年确实是最难的一年，2021年有了转机，2023年买房花了一大笔钱，精神确实容易紧张内耗。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "AI对大运流年的判断很准确，但对五行调理的建议偏于死板。己土身强喜金水，AI建议多穿黑白衣物，现实中命主更喜欢通过旅游和冥想（水木）调节，说明可以加入更多关于心理和行为层面的现代调整建议，而非死板的‘穿衣颜色’。",
+    "insight": "对于身强需要泄秀的命局，不要仅限于提供物理改运建议，多引导用户进行创造性表达（如写作、输出）来泄火土之气。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_002",
+    "nickname": "小林",
+    "gender": "坤造",
+    "birth_time_raw": "1993-10-15 08:30",
+    "birth_place": "广东省广州市",
+    "longitude": 113.26,
+    "birth_time_solar": "1993-10-15 08:06:50",
+    "bazi": {
+      "year": "癸酉",
+      "month": "壬戌",
+      "day": "己未",
+      "day_master": "己土",
+      "hour": "戊辰"
+    },
+    "life_events": [
+      {
+        "year": 2017,
+        "event": "硕士毕业进入外企，担任数据分析师。"
+      },
+      {
+        "year": 2020,
+        "event": "结婚，丈夫为大学同学，感情平稳。"
+      },
+      {
+        "year": 2024,
+        "event": "晋升为部门主管，工作量翻倍，出现失眠。"
+      }
+    ],
+    "ai_report_mock": "己土生于戌月，土旺，坐下未土，八字偏强。喜水木，忌火土。壬癸水透出为财，但有戊土劫财在时干。2020庚子年子未相害但财星旺，成婚。2024甲辰年正官透出，职权提升，但辰戌未相冲，压力极大导致神经衰弱。",
+    "user_feedback": {
+      "rating_character": 4,
+      "rating_career": 5,
+      "rating_wealth": 3,
+      "rating_love": 5,
+      "rating_health": 4,
+      "user_comment": "说我2024年升职但失眠很准。感情也很稳定。但财运上说我有漏财，我自认为存钱挺厉害的，没觉得有大漏财。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "时干戊土劫财为忌，本有夺财之嫌，但月干壬水正财有年支酉金食神相生，属于食神生财，且戌土月令为财库。虽然八字劫财多，但原局食伤流通，财源不断。AI把‘时柱劫财’直接判定为‘容易漏财’是不对的，属于刻板套用神煞或十神符号。",
+    "insight": "有食伤相生的劫财格，往往能够通过才华赚取超额收益，不应盲目断定漏财。要着重分析其‘花钱大方但赚钱也快’的现代财务动态。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_003",
+    "nickname": "阿明",
+    "gender": "乾造",
+    "birth_time_raw": "1988-02-04 22:30",
+    "birth_place": "北京市",
+    "longitude": 116.4,
+    "birth_time_solar": "1988-02-04 22:15:36",
+    "bazi": {
+      "year": "丁卯",
+      "month": "癸丑",
+      "day": "己亥",
+      "day_master": "己土",
+      "hour": "乙亥"
+    },
+    "life_events": [
+      {
+        "year": 2012,
+        "event": "考上公务员，进入体制内工作。"
+      },
+      {
+        "year": 2019,
+        "event": "因人际关系得罪领导，被边缘化，极其压抑。"
+      }
+    ],
+    "ai_report_mock": "己土生于丑月微弱，坐下亥水，天干癸水透出，日主偏弱。喜火土，忌金水木。天干癸丁相冲，偏印受克，七杀乙木透出克身。2019己亥年亥水加力克火，事业压力大，人际不和。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 4,
+      "rating_wealth": 3,
+      "rating_love": 3,
+      "rating_health": 5,
+      "user_comment": "性格确实比较敏感懦弱，2019年确实在单位被冷落，精神非常痛苦，还得了胃溃疡。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "AI断性格很准。丑土中有己土比肩，但被亥水湿土所冻，木土交战。2019年岁运并临亥水，土气极弱。AI指出了胃部（土受克）问题很准。需要注意：偏印丁火受冲克时，人容易悲观抑郁，可增加情绪心理学方面的心理建设引导。",
+    "insight": "当八字中唯一的火（印星）受克严重时，LLM应提示用户警惕抑郁情绪，加强心肺和消化系统保健，避免陷入消极死循环。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_004",
+    "nickname": "张女士",
+    "gender": "坤造",
+    "birth_time_raw": "1985-07-20 04:15",
+    "birth_place": "山东省济南市",
+    "longitude": 117.0,
+    "birth_time_solar": "1985-07-20 04:03:00",
+    "bazi": {
+      "year": "乙丑",
+      "month": "癸未",
+      "day": "庚辰",
+      "day_master": "庚金",
+      "hour": "戊寅"
+    },
+    "life_events": [
+      {
+        "year": 2015,
+        "event": "自主创业做教育培训学校，规模迅速扩大。"
+      },
+      {
+        "year": 2021,
+        "event": "受双减政策影响，学校关闭，负债累累。"
+      }
+    ],
+    "ai_report_mock": "庚金生于未月，坐下辰土，天干戊土透出，属于印旺身强。喜水木，忌土金。2015乙未年，天干乙庚合木财，创业大吉。2021辛丑年，丑未辰相冲，土多金埋，学校倒闭负债。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 5,
+      "rating_wealth": 5,
+      "rating_love": 4,
+      "rating_health": 4,
+      "user_comment": "算得非常准，2015和2021年的两件大事全对。我现在确实负债压力很大，不知道什么时候能翻身。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "该盘是典型的‘印旺为忌，土多金埋’。遇到丑未冲的流年，土气更旺，直接将财源（癸水伤官、乙木正财）克尽。AI在此处的预测逻辑非常完备。可给予负债用户更多现实的破产重组、心态调适建议，做有温度的AI。",
+    "insight": "对处于‘印旺土埋’低谷期的用户，AI切忌雪上加霜，应建议其‘多走动、多输出（食伤泄秀）’，不要闷在家里，主动寻求外界（水木）能量。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_005",
+    "nickname": "Eva",
+    "gender": "坤造",
+    "birth_time_raw": "1995-12-05 18:00",
+    "birth_place": "上海市",
+    "longitude": 121.47,
+    "birth_time_solar": "1995-12-05 18:05:52",
+    "bazi": {
+      "year": "乙亥",
+      "month": "丁亥",
+      "day": "庚申",
+      "day_master": "庚金",
+      "hour": "乙酉"
+    },
+    "life_events": [
+      {
+        "year": 2019,
+        "event": "跨国留学毕业，留在当地从事金融投行工作。"
+      },
+      {
+        "year": 2022,
+        "event": "与外籍男友分手，情感备受打击。"
+      }
+    ],
+    "ai_report_mock": "庚金坐申，时支酉金，日主强根。但生于亥月，天干两透乙木，食神生财。喜火调候，喜土生金。2019己亥年食神生财，留学顺利。2022壬寅年，地支寅申冲，冲动夫妻宫，与男友感情破裂分手。",
+    "user_feedback": {
+      "rating_character": 4,
+      "rating_career": 5,
+      "rating_wealth": 4,
+      "rating_love": 5,
+      "rating_health": 4,
+      "user_comment": "感情变动和留学情况很准。不过说我适合做金融，其实我是做投行里的公关和品牌传播，不算传统纯数字金融。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "庚金喜火炼，八字天干丁火官星受两亥水克制，官星无力。但乙木生丁火，流通尚可。她做公关（木火属性）比做纯金融数字分析（金水属性）更为贴合其喜用。AI将‘金融’作为推荐第一位偏离了‘丁火喜用’的本质。",
+    "insight": "当官星（火）为用神但偏弱，食伤（水）旺时，事业推荐应优先考虑公关、传媒、咨询等以口才和人际沟通（木火）为媒介的现代行业，而非纯理科金融。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_006",
+    "nickname": "老陈",
+    "gender": "乾造",
+    "birth_time_raw": "1978-04-12 02:40",
+    "birth_place": "陕西省西安市",
+    "longitude": 108.94,
+    "birth_time_solar": "1978-04-12 01:55:45",
+    "bazi": {
+      "year": "戊午",
+      "month": "丙辰",
+      "day": "甲寅",
+      "day_master": "甲木",
+      "hour": "乙丑"
+    },
+    "life_events": [
+      {
+        "year": 2008,
+        "event": "结婚并喜得贵子。"
+      },
+      {
+        "year": 2016,
+        "event": "合伙开办工厂，生产建材，财运大爆发。"
+      },
+      {
+        "year": 2023,
+        "event": "厂房搬迁重组，面临大额环保罚款。"
+      }
+    ],
+    "ai_report_mock": "甲木生于辰月有余气，日支寅木强根，身强健旺。喜火土，忌水木。2016丙申年食神生财，工厂盈利。2023癸卯年，劫财夺财，且地支寅卯辰三会木局克辰土财星，因规制、政策罚款破财。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 4,
+      "rating_wealth": 5,
+      "rating_love": 4,
+      "rating_health": 4,
+      "user_comment": "2023年的环保罚款和停工整顿说得非常对，确实是因为政策原因。2016年赚了第一桶金也对。我平时性格确实风风火火，脾气不太好。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "三会木局为忌夺辰土财星，辰为印库、土财，被强木所克，代表政策（印）与钱财（财）冲突。AI分析逻辑完全符合实战。注意提示命主，脾气火爆（木火相生）在流年遇劫财时极易冲动做决策，必须加强性格修养。",
+    "insight": "三会木局克财库的流年，必然发生因为‘政策、合规、长辈、房产’相关的被迫开支，AI应明确建议合规经营，收敛锋芒。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_007",
+    "nickname": "小雨",
+    "gender": "坤造",
+    "birth_time_raw": "1998-08-30 15:45",
+    "birth_place": "浙江省杭州市",
+    "longitude": 120.15,
+    "birth_time_solar": "1998-08-30 15:45:36",
+    "bazi": {
+      "year": "戊寅",
+      "month": "庚申",
+      "day": "己未",
+      "day_master": "己土",
+      "hour": "壬申"
+    },
+    "life_events": [
+      {
+        "year": 2020,
+        "event": "考研落榜，心情极度灰暗。"
+      },
+      {
+        "year": 2022,
+        "event": "顺利考入知名互联网公司担任产品经理。"
+      }
+    ],
+    "ai_report_mock": "己土坐未，庚金伤官生壬水正财，申金当令。伤官极旺。喜火土帮身，忌金水。2020庚子年，金水过旺泄身过度，且子未相害，考研失利。2022壬寅年，官星出线但伤官见官，工作有动荡但最终落实。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 4,
+      "rating_wealth": 4,
+      "rating_love": 2,
+      "rating_health": 4,
+      "user_comment": "性格说我点子多、反叛权威、不服管教很准，我确实跟前老板闹翻过。考研失败也准。但感情上说我2022年桃花旺，其实我一直单身到现在，根本没谈。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "女命伤官旺（申庚重重），天生克制官杀（寅木受申金冲克，寅申冲），官星代表丈夫、男友。因此，虽流年壬寅官星显现，但原局伤官太旺，金旺克木，寅木被彻底冲碎，根本成不了姻缘，反而体现为工作变动。AI机械地看到官星流年就断‘桃花旺’是严重偏差。",
+    "insight": "女命若伤官重重且无财星强力通关，流年遇官杀时容易‘伤官见官’，感情非但没有桃花，反而容易出现口舌是非、男方退缩或彻底无缘，AI应改判为‘以工作调动代替感情期待’。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_008",
+    "nickname": "大刘",
+    "gender": "乾造",
+    "birth_time_raw": "1975-12-11 06:10",
+    "birth_place": "湖北省武汉市",
+    "longitude": 114.3,
+    "birth_time_solar": "1975-12-11 05:47:12",
+    "bazi": {
+      "year": "乙卯",
+      "month": "戊子",
+      "day": "辛酉",
+      "day_master": "辛金",
+      "hour": "辛卯"
+    },
+    "life_events": [
+      {
+        "year": 2002,
+        "event": "结婚成家。"
+      },
+      {
+        "year": 2011,
+        "event": "晋升为国企中层管理。"
+      },
+      {
+        "year": 2023,
+        "event": "与妻子协议离婚，净身出户。"
+      }
+    ],
+    "ai_report_mock": "辛金坐酉，时干辛金帮身。生于子月水旺泄金，年支时支两卯木财星。身财两停，但地支子酉相破，双卯冲一酉，夫妻宫酉金被严重冲克。2023癸卯年，地支形成三卯冲一酉，夫妻宫彻底被冲毁，婚姻破裂离婚。",
+    "user_feedback": {
+      "rating_character": 4,
+      "rating_career": 4,
+      "rating_wealth": 3,
+      "rating_love": 5,
+      "rating_health": 4,
+      "user_comment": "婚姻这块断得神准，2023年确实离婚了，净身出户，财运也一落千丈。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "双卯冲酉，岁运再来卯木，构成三卯冲酉。日支酉金既是夫妻宫，又是日主的强根（禄神）。禄神受冲代表身体或家庭根基动摇。AI对2023年离婚的趋势把握极准。需要总结：禄神受冲时，往往伴随大额财产流失（净身出户），可归纳为通用规律。",
+    "insight": "日支既是夫妻宫又是日主禄神（如辛酉、甲寅等），一旦在流年遭遇三冲一或严重刑克，不仅主婚姻破裂，还主个人资产根基大失，AI需着重做资产保全提示。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_009",
+    "nickname": "小徐",
+    "gender": "乾造",
+    "birth_time_raw": "1992-03-08 20:00",
+    "birth_place": "江苏省南京市",
+    "longitude": 118.78,
+    "birth_time_solar": "1992-03-08 19:55:07",
+    "bazi": {
+      "year": "壬申",
+      "month": "癸卯",
+      "day": "癸亥",
+      "day_master": "癸水",
+      "hour": "壬戌"
+    },
+    "life_events": [
+      {
+        "year": 2016,
+        "event": "入职互联网大厂做软件开发。"
+      },
+      {
+        "year": 2023,
+        "event": "被裁员，拿到N+3补偿，转为自由职业者。"
+      }
+    ],
+    "ai_report_mock": "癸水坐亥，年柱壬申，日主极强，水旺。月令卯木食神泄秀。喜木火土，忌金水。2023癸卯年，食神当令，申亥相害但亥卯半合木局。食神代表自由与才华释放，因此被裁员后主动转为自由职业，发挥技术特长。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 5,
+      "rating_wealth": 4,
+      "rating_love": 3,
+      "rating_health": 4,
+      "user_comment": "说我适合做自由职业很对。被裁员后我确实自己接单做独立开发者，感觉比在公司写代码舒服多了，收入也还行。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "水旺喜木泄，月令食神卯木为喜用。2023癸卯年，喜用神伏吟，亥卯半合木局，食神力量大增。虽然失业，但对日主而言反而是摆脱束缚、发挥才华的契机。AI将失业转化为‘自由职业转型契机’的现代解读非常高明。",
+    "insight": "身强食神为喜用的命盘，流年遇食伤大旺时，往往代表摆脱压抑体制、自主创业或从事自由职业，AI生成建议时应以鼓励创新、技术变现为主。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_010",
+    "nickname": "莉莉",
+    "gender": "坤造",
+    "birth_time_raw": "1989-11-28 01:15",
+    "birth_place": "四川省乐山市",
+    "longitude": 103.76,
+    "birth_time_solar": "1989-11-28 00:10:05",
+    "bazi": {
+      "year": "己巳",
+      "month": "乙亥",
+      "day": "壬申",
+      "day_master": "壬水",
+      "hour": "庚子"
+    },
+    "life_events": [
+      {
+        "year": 2013,
+        "event": "与男友结婚，同年怀孕生子。"
+      },
+      {
+        "year": 2019,
+        "event": "丈夫出轨，婚姻名存实亡，但为了孩子没离婚。"
+      }
+    ],
+    "ai_report_mock": "壬水坐申，地支申子辰（缺辰）半合水局，庚金透出，日主身旺。月柱乙亥，乙木伤官透出。喜火土，忌金水。2019己亥年，己土正官（夫星）被流年地支亥水克制，且巳亥相冲冲动年支，婚姻发生严重感情危机。",
+    "user_feedback": {
+      "rating_character": 4,
+      "rating_career": 3,
+      "rating_wealth": 3,
+      "rating_love": 5,
+      "rating_health": 4,
+      "user_comment": "感情运势很准，2019年确实发现了老公出轨，天塌了一样，至今我们都是分居状态。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "巳亥冲，亥水为比劫，比劫冲年支财官，代表竞争对手（第三者）争夺夫星。且天干乙木伤官克己土正官，本有伤官见官之嫌。AI分析点出了正官受克与比劫夺官的本质。后续可针对此类婚姻受伤用户，提供心理重建及独立自主的现代女性职业规划建议。",
+    "insight": "官星弱且逢伤官克制、地支比劫夺官的命盘，极易在劫财比肩旺的流年遭遇配偶出轨。AI应鼓励其掌握财务主动权，进行自我价值重塑。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_011",
+    "nickname": "赵先生",
+    "gender": "乾造",
+    "birth_time_raw": "1980-08-05 15:30",
+    "birth_place": "河北省石家庄市",
+    "longitude": 114.48,
+    "birth_time_solar": "1980-08-05 15:07:55",
+    "bazi": {
+      "year": "庚申",
+      "month": "癸未",
+      "day": "庚子",
+      "day_master": "庚金",
+      "hour": "甲申"
+    },
+    "life_events": [
+      {
+        "year": 2005,
+        "event": "进入国有银行工作至今，岗位稳定但无太大晋升。"
+      },
+      {
+        "year": 2022,
+        "event": "投资股票遭遇腰斩，损失惨重。"
+      }
+    ],
+    "ai_report_mock": "庚金坐申，生于未月得生，年柱庚申帮身，日主极旺。天干癸水伤官，时干甲木偏财。喜水木，忌土金。2022壬寅年，地支寅申冲，比劫夺财，盲目投资股市导致大亏损。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 4,
+      "rating_wealth": 5,
+      "rating_love": 4,
+      "rating_health": 4,
+      "user_comment": "股市大亏非常准，2022年听信朋友小道消息，亏了五十万。性格说我固执、听不进劝很符合。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "庚金比劫重重，天生具有投机和固执心性。时干甲木偏财无根，最忌地支申金冲克。2022寅申冲，偏财根基被连根拔起。AI对投机亏损的判定极其准确。需要在 Prompt 中加入针对‘比劫重重’男命的盲目投机警告逻辑。",
+    "insight": "比劫过旺且财星无根的命盘，一旦流年地支逢冲（财根受冲），100%会因为盲目合伙或投机股票破财，AI必须在理财模块给出极高风险预警。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_012",
+    "nickname": "小美",
+    "gender": "坤造",
+    "birth_time_raw": "1996-03-24 10:20",
+    "birth_place": "福建省福州市",
+    "longitude": 119.3,
+    "birth_time_solar": "1996-03-24 10:17:12",
+    "bazi": {
+      "year": "丙子",
+      "month": "辛卯",
+      "day": "庚辰",
+      "day_master": "庚金",
+      "hour": "辛巳"
+    },
+    "life_events": [
+      {
+        "year": 2018,
+        "event": "考入某地级市人民医院当护士。"
+      },
+      {
+        "year": 2023,
+        "event": "因工作压力太大辞职，考入编制内的校医岗位。"
+      }
+    ],
+    "ai_report_mock": "庚金坐辰有印生，月干辛金劫财。但生于卯月木旺，时支巳火官星克金。日元中和偏弱。喜土金，忌水木。2023癸卯年，地支卯辰相害，且伤官癸水透出，工作中忍无可忍愤而辞职，但因辰土印星暗中保护，顺利换到清闲岗位。",
+    "user_feedback": {
+      "rating_character": 4,
+      "rating_career": 5,
+      "rating_wealth": 4,
+      "rating_love": 3,
+      "rating_health": 4,
+      "user_comment": "换工作的情况完全对，之前在ICU当护士简直不是人过的日子，去年终于考编上岸做校医了，虽然钱少了一点但轻松很多。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "卯辰相害，印星（辰土）受克，代表工作环境变动及心理防线崩溃。但原局辰土为庚金之养地，能够生金。AI抓住了伤官透出与印星变动的心路历程，翻译得符合现代职业心理。很好。",
+    "insight": "印星受流年财星相害时，代表因为追求生活质量（财）而放弃高压职位（印），转求清闲。AI应解读为‘职场减压、求稳转型’。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_013",
+    "nickname": "老武",
+    "gender": "乾造",
+    "birth_time_raw": "1972-06-25 14:40",
+    "birth_place": "吉林省长春市",
+    "longitude": 125.32,
+    "birth_time_solar": "1972-06-25 15:01:16",
+    "bazi": {
+      "year": "壬子",
+      "month": "丙午",
+      "day": "戊申",
+      "day_master": "戊土",
+      "hour": "庚申"
+    },
+    "life_events": [
+      {
+        "year": 1996,
+        "event": "大学毕业分配到地方设计院。"
+      },
+      {
+        "year": 2014,
+        "event": "辞职开办工程设计咨询公司，利润丰厚。"
+      },
+      {
+        "year": 2020,
+        "event": "遭遇合同纠纷，回款极其困难，公司资金链断裂。"
+      }
+    ],
+    "ai_report_mock": "戊土生于午月得印生，但地支申子辰（缺辰）半合水局，年柱壬子双冲丙午。水火交战，日主偏弱，喜火土，忌金水。2020庚子年，地支子午冲，水旺冲午火正印，大忌。代表合同违约、公司根基印星受损，破财严重。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 5,
+      "rating_wealth": 4,
+      "rating_love": 4,
+      "rating_health": 3,
+      "user_comment": "2020年确实差点破产，因为大客户赖账，打了两年官司。性格中说我急躁但有技术能力很对。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "年柱壬子与月柱丙午双冲（水火交战，枭神夺食/财印交战）。流年再见子水，引动冲克。正印受冲，代表信誉、合同、资质出现重大问题。AI找准了火水交战的诱因。必须提醒此类格局命主，流年遇水冲火时，合同签署必须极度严谨，不能凭义气做事。",
+    "insight": "原局有子午双冲的八字，在流年再次引动子午冲时，必然体现为信誉受损或合同违约官司，AI在风控模块必须予以提示。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_014",
+    "nickname": "林小姐",
+    "gender": "坤造",
+    "birth_time_raw": "2000-09-02 22:30",
+    "birth_place": "江苏省苏州市",
+    "longitude": 120.62,
+    "birth_time_solar": "2000-09-02 22:32:28",
+    "bazi": {
+      "year": "庚辰",
+      "month": "甲申",
+      "day": "己未",
+      "day_master": "己土",
+      "hour": "乙亥"
+    },
+    "life_events": [
+      {
+        "year": 2022,
+        "event": "大学毕业，考研失利，考编也未上岸。"
+      },
+      {
+        "year": 2023,
+        "event": "妥协进入一家民营企业做HR行政工作。"
+      }
+    ],
+    "ai_report_mock": "己土坐未，生于申月金旺，天干透出庚金伤官。甲木正官被庚金克制（伤官见官）。喜火通关生土，忌金水。2022壬寅年，正官寅木与原局申金冲克，工作感情皆动荡不宁，考学失败。2023癸卯年，七杀生旺，压力虽大但能勉强落实工作。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 4,
+      "rating_wealth": 3,
+      "rating_love": 2,
+      "rating_health": 4,
+      "user_comment": "性格分析说我内心其实很有傲气，不喜欢受条条框框限制但又不得不考编，很对。2022年过得特别痛苦。但是感情上说我22年有正缘完全胡说，我连男生的手都没碰到。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "又是一个典型的‘伤官见官’却误判桃花的案例。庚金伤官直接克制甲木正官，代表排斥和否定官星（体制、传统感情）。流年壬寅虽然官星显现，但被原局申金一冲，官星立碎，根本不可能有桃花，只会体现为对前途的迷茫与考试失败。AI必须纠正官星显现即有桃花的机械断法。",
+    "insight": "女命伤官见官的格局，在官杀受冲流年，重点分析个人价值与体制权威的冲突（如考编失败、与领导冲突），感情判定应直接断为‘排斥异性，无实质桃花’。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_015",
+    "nickname": "老杨",
+    "gender": "乾造",
+    "birth_time_raw": "1968-11-14 10:15",
+    "birth_place": "河南省郑州市",
+    "longitude": 113.65,
+    "birth_time_solar": "1968-11-14 09:49:36",
+    "bazi": {
+      "year": "戊申",
+      "month": "癸亥",
+      "day": "己未",
+      "day_master": "己土",
+      "hour": "己巳"
+    },
+    "life_events": [
+      {
+        "year": 1992,
+        "event": "结婚，妻子贤惠。"
+      },
+      {
+        "year": 2010,
+        "event": "升职为某事业单位处级干部。"
+      },
+      {
+        "year": 2024,
+        "event": "办理退休，感觉失落，查出高血压。"
+      }
+    ],
+    "ai_report_mock": "己土生于亥月失令，但坐未土强根，时柱己巳生身，戊土帮身，日主中和偏强。喜木火，忌金水。2024甲辰年退休，甲木官星与日主己土相合，退居幕后。辰戌相冲（若有戌），但原局未辰无冲，平稳退休，但要注意心血管（巳火受亥水暗克）健康。",
+    "user_feedback": {
+      "rating_character": 4,
+      "rating_career": 5,
+      "rating_wealth": 4,
+      "rating_love": 4,
+      "rating_health": 5,
+      "user_comment": "今年确实刚刚办理了退休手续，心里空落落的。体检也确实查出了高血压，医生说要注意脑血管。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "原局己巳时柱，巳火为印星为用，但被月令亥水遥冲，火受伤。甲辰流年，湿土晦火，加剧了火（代表心脑血管、眼睛）的衰弱，故得高血压。AI在健康五行判断上非常老道。可以把‘水火相冲，湿土晦火易得心血管疾病’写入经验库。",
+    "insight": "八字有巳亥冲，火气偏弱者，在湿土（辰、丑）流年极易引发心脑血管、高血压或眼部病变，AI需重点做健康预警。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_016",
+    "nickname": "阿珍",
+    "gender": "坤造",
+    "birth_time_raw": "1994-07-08 16:30",
+    "birth_place": "湖南省长沙市",
+    "longitude": 112.98,
+    "birth_time_solar": "1994-07-08 16:01:52",
+    "bazi": {
+      "year": "甲戌",
+      "month": "辛未",
+      "day": "庚子",
+      "day_master": "庚金",
+      "hour": "甲申"
+    },
+    "life_events": [
+      {
+        "year": 2018,
+        "event": "因工作表现优异获得市级表彰。"
+      },
+      {
+        "year": 2021,
+        "event": "恋爱并同居，但双方因财务问题摩擦不断。"
+      }
+    ],
+    "ai_report_mock": "庚金生于未月得生，时支申金为强根，八字身强。喜水木火，忌土金。庚子日柱，坐下子水伤官，性格清高。2021辛丑年，子丑合，夫妻宫被合，恋爱同居；但未丑戌三刑引动燥土克水，因财务（木被克）多摩擦。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 4,
+      "rating_wealth": 3,
+      "rating_love": 5,
+      "rating_health": 4,
+      "user_comment": "同居和因为钱吵架完全符合。我性格确实有点嘴硬心软，子水伤官形容得很像我。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "丑未戌三刑，燥土墓库被刑开，土多金埋，财星甲木无根。子丑合虽然引动了婚姻宫代表同居，但丑土为忌神，合入夫妻宫代表带来烦恼和经济压力（土克水，财源被断）。AI的‘子丑合代表同居，三刑代表财务摩擦’逻辑极其优秀。",
+    "insight": "流年地支合入夫妻宫且为忌神，同时伴随三刑克财时，代表‘虽有同居/恋爱，但会因为现实物质问题产生极大内耗’，AI应给出理性的物质风控建议。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_017",
+    "nickname": "大卫",
+    "gender": "乾造",
+    "birth_time_raw": "1983-11-22 00:45",
+    "birth_place": "辽宁省大连市",
+    "longitude": 121.62,
+    "birth_time_solar": "1983-11-22 00:51:28",
+    "bazi": {
+      "year": "癸亥",
+      "month": "癸亥",
+      "day": "甲子",
+      "day_master": "甲木",
+      "hour": "甲子"
+    },
+    "life_events": [
+      {
+        "year": 2007,
+        "event": "去英国留学，获得计算机硕士学位。"
+      },
+      {
+        "year": 2015,
+        "event": "回国进入外企担任技术专家，收入高但觉得空虚。"
+      }
+    ],
+    "ai_report_mock": "甲木生于亥月，地支两亥两子，天干两癸，满盘皆水。属于‘两气成象’或极旺之从旺格。喜水木，大忌土金，火为调候亦吉。2007丁亥年，水旺，远行海外读书顺利。从旺格性格清高孤僻，虽技术强但内心易觉空虚无依。",
+    "user_feedback": {
+      "rating_character": 4,
+      "rating_career": 4,
+      "rating_wealth": 4,
+      "rating_love": 2,
+      "rating_health": 4,
+      "user_comment": "说我清高孤僻、经常觉得人生虚无非常准。留学年份也对。但感情上说我因为挑剔一直单身不对，我只是单纯觉得谈恋爱麻烦，没有遇到能灵魂共鸣的人。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "水多木漂，全局无财官（土金）。从旺格极度纯粹。这种八字极度缺乏尘世烟火气，并非挑剔，而是没有世俗欲望。AI将其感情单身归结为‘挑剔’是套用了普通人的性格词汇。应修正为‘追求精神共鸣，视世俗婚恋为束缚’。",
+    "insight": "对印星极旺、无财官的极纯从旺格，其单身状态源于对世俗琐事和家庭义务的天然排斥，AI应从哲学、心理独立角度去分析，避免指责其挑剔。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_018",
+    "nickname": "老罗",
+    "gender": "乾造",
+    "birth_time_raw": "1969-08-14 18:30",
+    "birth_place": "四川省自贡市",
+    "longitude": 104.77,
+    "birth_time_solar": "1969-08-14 17:29:04",
+    "bazi": {
+      "year": "己酉",
+      "month": "壬申",
+      "day": "辛酉",
+      "day_master": "辛金",
+      "hour": "丁酉"
+    },
+    "life_events": [
+      {
+        "year": 1993,
+        "event": "结婚，但与妻子打闹不断。"
+      },
+      {
+        "year": 2012,
+        "event": "投资矿业失败，彻底破产，至今未能翻身。"
+      }
+    ],
+    "ai_report_mock": "辛金生于申月，地支三酉一申，天干己土生金，日主极强，构成‘从革格’（专旺格）。喜土金水，大忌木火。天干丁火七杀无根。2012壬辰年，本为水土流年，但辰酉合金，辰戌相冲（若有戌），从革格最忌木火透出引动比劫夺财。1993癸酉年成婚但比劫夺财，夫妻关系差。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 4,
+      "rating_wealth": 5,
+      "rating_love": 4,
+      "rating_health": 3,
+      "user_comment": "破产那年和跟老婆天天打架非常符合。我这辈子攒不下钱，有点钱就跟朋友喝酒花掉了，性格确实讲义气但脾气臭。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "满盘比劫（四金），属于典型的专旺格。专旺格最忌财星（木）岁运透出。因为比劫重重，一见财星必然群比争财。2012年走乙巳大运，乙木财星透出，被局中强金彻底撕碎，故破产。AI在此处的喜忌判定对专旺格的现代现实落点（讲义气但漏财、脾气差）把控精准。",
+    "insight": "金专旺格（从革格）最忌大运流年天干见木（财）。一见财星，必然发生大额破产、合同纠纷，AI在财富模块必须对此流年组合进行重点排查预警。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_019",
+    "nickname": "萍姐",
+    "gender": "坤造",
+    "birth_time_raw": "1974-03-05 10:45",
+    "birth_place": "辽宁省沈阳市",
+    "longitude": 123.42,
+    "birth_time_solar": "1974-03-05 10:58:43",
+    "bazi": {
+      "year": "甲寅",
+      "month": "丙寅",
+      "day": "乙亥",
+      "day_master": "乙木",
+      "hour": "辛巳"
+    },
+    "life_events": [
+      {
+        "year": 1996,
+        "event": "进入当地国资商场做会计。"
+      },
+      {
+        "year": 2018,
+        "event": "商场倒闭，被迫买断工龄下岗，在家做全职主妇至今。"
+      }
+    ],
+    "ai_report_mock": "乙木生于寅月，坐下亥水，年柱甲寅帮身，木旺身强。月干丙火伤官泄秀，时支巳火。水木清华。喜火土，忌水木。2018戊戌年，虽为喜用土财年，但巳亥相冲克制时支伤官，且原局寅亥合木，导致事业遭遇重大变故停滞。",
+    "user_feedback": {
+      "rating_character": 4,
+      "rating_career": 5,
+      "rating_wealth": 3,
+      "rating_love": 4,
+      "rating_health": 4,
+      "user_comment": "2018年被迫下岗很准，当时郁闷了很久，最后只能做家庭主妇。性格说我挺有才华和想法但没地方发挥也对。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "身强有伤官丙火泄秀，本有才华。但时支巳火被日支亥水紧贴相冲（巳亥相冲），伤官之根受损，且冲动了时柱门户。2018年进入辛酉大运，官杀克身，地支冲克加剧，故下岗赋闲。AI抓住了下岗的时间节点。需在Prompt中加入关于‘伤官受冲代表才华受限、工作平台丧失’的解释机制。",
+    "insight": "原局喜用神伤官（火）受日支（夫妻宫）冲克，代表一旦进入官杀大运，极易因为家庭原因（夫妻宫变动）或平台倒闭而放弃事业。AI在分析家庭主妇格局时，应强调如何在家中通过自媒体等线上渠道释放伤官才华。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  },
+  {
+    "case_id": "case_020",
+    "nickname": "小秦",
+    "gender": "乾造",
+    "birth_time_raw": "2002-12-25 04:30",
+    "birth_place": "广东省深圳市",
+    "longitude": 114.05,
+    "birth_time_solar": "2002-12-25 04:06:12",
+    "bazi": {
+      "year": "壬午",
+      "month": "壬子",
+      "day": "壬申",
+      "day_master": "壬水",
+      "hour": "壬寅"
+    },
+    "life_events": [
+      {
+        "year": 2021,
+        "event": "考入国内某重点大学计算机系。"
+      },
+      {
+        "year": 2024,
+        "event": "大三面临保研与就业抉择，极其焦虑迷茫。"
+      }
+    ],
+    "ai_report_mock": "天干四壬伏吟，地支子午冲、寅申冲。水火交战，金木交战。八字冲克极重，水旺身强. 喜火土木，大忌金水。2021辛丑年，地支子丑合，合住冲克，学业顺利考入好学校。2024甲辰年，地支申子辰合水局，比劫夺财，竞争压力极大，极其焦虑内耗。",
+    "user_feedback": {
+      "rating_character": 5,
+      "rating_career": 4,
+      "rating_wealth": 3,
+      "rating_love": 4,
+      "rating_health": 4,
+      "user_comment": "考上好大学和现在非常焦虑完全符合。我们专业竞争太激烈了，保研名额少，天天失眠脱发。性格说我内心很冲突，一会儿想躺平一会儿想卷，太真实了。",
+      "feedback_quality": "high"
+    },
+    "practitioner_correction": "天干四水伏吟本身就代表精神上的重影、内耗。地支子午冲、寅申冲，构成‘天干一气，地支乱冲’。这种格局的人一生波动极大，内心冲突极强。2024比劫化水大旺，竞争激烈。AI把‘内耗冲突’翻译成‘一会儿躺平一会儿想卷’的现代焦虑语境，极为出彩。应当总结为此类伏吟乱冲命格的典型心理词汇。",
+    "insight": "天干四字伏吟且地支多冲的命盘，属于典型的高度内耗型现代人格，AI在心理板块应引入‘认知行为疗法（CBT）’风格的调理建议，避免恐吓其‘多灾多难’。",
+    "case_source": "mock",
+    "consent_status": 1,
+    "is_anonymized": 1,
+    "birth_time_confidence": "high"
+  }
+]
